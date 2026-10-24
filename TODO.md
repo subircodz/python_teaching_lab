@@ -9,7 +9,7 @@ This is the initial backlog. Priorities may change after CodeYoung shares the as
 - [ ] Confirm class duration, schedule, platform, and coding environment.
 - [ ] Check the installed Python version.
 - [ ] Check whether Tkinter is installed and can open a window.
-- [ ] Refresh variables, input/output, data types, and operators.
+- [ ] Work through the reference notes in 01_python_foundations/ and run every example.
 - [ ] Practise explaining beginner mistakes without giving the answer immediately.
 
 ## Priority 2: Core Python refresh
@@ -33,7 +33,7 @@ This is the initial backlog. Priorities may change after CodeYoung shares the as
 
 ## Priority 4: Repository materials
 
-- [ ] Add notes only after reviewing the assigned course.
+- [x] Add provisional Python foundations notes, practice exercises, and instructor solutions.
 - [ ] Add lesson plans for confirmed topics.
 - [ ] Add exercises with inputs, constraints, and expected results.
 - [ ] Add instructor-only solutions in the separate solutions directory.
