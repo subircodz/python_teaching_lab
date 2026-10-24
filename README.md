@@ -48,7 +48,7 @@ python_teaching_lab/
 └── projects/
 ```
 
-Folders may remain empty until there is useful material to add. Resources should be added when they support an assigned topic or a clear teaching objective.
+Each active learning phase should contain useful reference notes, tested demonstrations, practice tasks, and instructor solutions as appropriate. Avoid filler files, but do not leave a phase empty when it is part of the current preparation plan. Until the official syllabus arrives, foundational resources are provisional and should be adjusted to match the assigned course.
 
 ## Instructional workflow
 
