@@ -1,34 +1,28 @@
 # Python Teaching Lab
 
-A practical preparation workspace for teaching Python at CodeYoung.
+A practical collection of Python teaching resources, coding demonstrations, exercises, and small projects for beginner-friendly programming instruction, with a dedicated focus on Tkinter GUI development.
 
 ## Purpose
 
-This repository helps me prepare to teach school students, including learners who may be new to programming. The focus is on accurate Python knowledge, simple explanations, classroom demonstrations, exercises, debugging, and small projects.
+The repository supports the preparation and delivery of clear, practical Python lessons for young learners. It prioritizes live coding, guided practice, problem-solving, debugging, and building working programs over classroom note-writing.
 
-Tkinter is a required part of this track because it came up during the teaching interview.
+The materials are being organized around the practical requirements of teaching with CodeYoung. The assigned syllabus, student level, and lesson format will determine the final teaching sequence and depth.
 
-This repository is separate from `python_engineering` and `python-backend-engineering`. Do not merge their roadmaps into this project.
+## Teaching approach
 
-## Current status
-
-I expect to join CodeYoung on 28 October 2026. The exact course, student ages, and prior experience have not yet been confirmed. Until the assigned syllabus or onboarding materials are available, the roadmap is provisional.
-
-## Learning principles
-
-- Use simple, natural Indian English.
-- Explain a concept before asking questions.
-- Use small examples and relatable explanations.
-- Explain what a concept does, why it is useful, when to use it, and common mistakes.
-- Ask one retrieval or design question at a time.
-- Let me attempt exercises before showing solutions, unless I ask for help.
-- Correct mistakes directly and explain why.
-- Keep instructor notes separate from student-facing materials when needed.
-- Give every exercise a clear task, constraints, and expected behaviour.
-- Preserve original code submissions. Put reviewed or improved versions in separate files.
+- Use clear, simple language suited to the learner's current level.
+- Explain what a concept does, why it matters, and where it is useful.
+- Introduce concepts through small examples and relatable problems.
+- Demonstrate code execution and encourage learners to predict results.
+- Give learners meaningful opportunities to write, run, test, and debug code.
+- Use exercises with clear requirements and expected behaviour.
+- Address common mistakes and explain how to investigate them.
+- Build understanding through practical tasks and small projects.
+- Keep instructor solutions separate from student exercises.
+- Avoid activities centred on copying long notes. Prioritize coding and active practice.
 - Do not use em dashes anywhere in this learning track.
 
-## Repository map
+## Repository structure
 
 ```text
 python_teaching_lab/
@@ -54,59 +48,60 @@ python_teaching_lab/
 └── projects/
 ```
 
-Folders are created with `.gitkeep` files until there is useful material to put in them. Add files only when they support the actual curriculum or a clear preparation need.
+Folders may remain empty until there is useful material to add. Resources should be added when they support an assigned topic or a clear teaching objective.
 
-## Learning workflow
+## Instructional workflow
 
-For each topic:
+A topic can be prepared using this sequence:
 
-1. Identify the learning objective and likely student level.
+1. Define the learning objective and the expected learner level.
 2. Explain the concept in plain language.
-3. Show a small example and explain it.
-4. Point out common mistakes.
-5. Attempt an exercise.
-6. Review the result against the expected behaviour.
-7. Practise explaining the concept to a student.
-8. Save useful notes, exercises, or demonstrations.
-9. Update the roadmap and TODO list when appropriate.
+3. Demonstrate a small, working example.
+4. Walk through the code and observe its behaviour.
+5. Identify likely mistakes and demonstrate basic debugging.
+6. Provide a focused coding exercise with clear requirements.
+7. Review the result against the expected behaviour.
+8. Extend the task into a small practical challenge when appropriate.
+9. Check that the concept can be explained clearly and demonstrated independently.
 
-A topic is ready for teaching when I can explain it simply, demonstrate it, predict its behaviour, identify common errors, solve a basic problem independently, and help a learner who is stuck.
+A topic is ready for instruction when the example runs reliably, the explanation is clear, common errors can be diagnosed, and the exercise has a well-defined expected result.
 
-## Tkinter scope
+## Tkinter focus
 
-Tkinter is mandatory. The planned scope includes:
+Tkinter is a required area of preparation and has its own dedicated directory. The planned scope includes:
 
-- GUI basics and Tkinter's role in Python
+- What Tkinter is and when a graphical interface is useful
 - Creating a window and understanding `mainloop()`
 - Labels, buttons, entry fields, and text widgets
-- Reading input and displaying results
+- Reading user input and displaying output
 - Callback functions and event-driven programming
 - Passing a function as a callback versus calling it immediately
-- `command` and `bind()`
-- Layouts with `pack()`, `grid()`, and `place()`
-- Widget configuration, validation, and basic error handling
-- Debugging common GUI problems
-- Small applications such as a greeting app, age calculator, calculator, quiz, and student form
-- Interview questions and beginner-friendly explanations
+- The `command` option and `bind()`
+- Layout management with `pack()`, `grid()`, and `place()`
+- Widget configuration and basic input validation
+- Handling errors and debugging common GUI issues
+- Building small applications such as a greeting app, age calculator, calculator, quiz, and student form
+- Explaining Tkinter concepts in a way that is accessible to beginners
 
-Use the official Python documentation as the technical reference: https://docs.python.org/3/library/tkinter.html
+Technical reference: [Python Tkinter documentation](https://docs.python.org/3/library/tkinter.html).
 
-## Curriculum rule
+## Curriculum alignment
 
-The actual CodeYoung syllabus and onboarding material take priority over this provisional plan. Once they are available, compare the assigned topics with this repository, then adjust the order and scope. Do not assume that every student is a beginner or that every listed topic is part of the assigned course.
+The roadmap is provisional until the assigned syllabus and onboarding requirements are confirmed. Those requirements take priority over the suggested sequence in this repository. The scope and order should be updated to match the course, learner experience, lesson duration, and teaching platform.
 
-## First steps
+The repository is focused on Python teaching and Tkinter preparation. It is separate from the Python engineering and Python backend engineering learning tracks.
 
-1. Obtain the assigned course outline, student level, lesson format, and teaching platform details.
-2. Check the local Python version and confirm that Tkinter can run in the environment.
-3. Refresh Python fundamentals in the order listed in `ROADMAP.md`.
-4. Prepare a small set of clear demonstrations and exercises.
-5. Study Tkinter basics and practise explaining callbacks and the event loop.
-6. Update `TODO.md` as requirements become known.
+## Getting started
+
+1. Review `ROADMAP.md` to understand the planned topic sequence.
+2. Review `TODO.md` to identify current preparation priorities.
+3. Confirm the Python environment and verify that Tkinter runs correctly.
+4. Prepare and test demonstrations before using them in a lesson.
+5. Create exercises with clear instructions and expected behaviour.
+6. Update the roadmap as the assigned curriculum and teaching requirements become available.
 
 ## References
 
-- Python documentation: https://docs.python.org/3/
-- Tkinter documentation: https://docs.python.org/3/library/tkinter.html
-- CodeYoung website: https://www.codeyoung.com/
-
+- [Python documentation](https://docs.python.org/3/)
+- [Tkinter documentation](https://docs.python.org/3/library/tkinter.html)
+- [CodeYoung](https://www.codeyoung.com/)
