@@ -185,11 +185,38 @@ age = 18          # Assign 18 to age
 print(age == 18)  # Compare age with 18; prints True
 ```
 
-### Mistake 4: Forgetting that elif stops at the first match
+### Mistake 4: Confusing == and is
+
+The `==` operator checks whether two values are equal. The `is` operator checks whether two references point to the exact same object.
+
+```python
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+
+print(a == b)  # True: the lists have equal contents
+print(a is b)  # False: they are separate list objects
+print(a is c)  # True: c refers to the same object as a
+```
+
+For beginners, think of `==` as asking, "Do these have the same value?" and `is` as asking, "Are these the very same object?"
+
+A common and useful place to use `is` is when checking for `None`:
+
+```python
+result = None
+
+if result is None:
+    print("No result available.")
+```
+
+Use `is None` for this check. Do not use `is` as a general replacement for `==`.
+
+### Mistake 5: Forgetting that elif stops at the first match
 
 Python does not run every matching branch. It runs the first true branch and skips the rest.
 
-### Mistake 5: Assuming words inside strings are Boolean values
+### Mistake 6: Assuming words inside strings are Boolean values
 
 `"False"` is a non-empty string, not the Boolean value `False`. Python treats the non-empty string as truthy. See [Truthiness and bool](01_truthiness_and_bool.md) for more examples.
 
