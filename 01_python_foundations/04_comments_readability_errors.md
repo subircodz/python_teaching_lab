@@ -164,6 +164,42 @@ Try prompts such as:
 
 Give enough help to keep the learner moving, but let them make the correction whenever possible.
 
+## 7. Practice example: input and type conversion
+
+A common beginner mistake is forgetting that input() returns a string.
+
+~~~python
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+
+print("Hello", name)
+
+# Try to calculate the age next year.
+next_age = age + 1
+
+print("Next year you will be", next_age)
+~~~
+
+Here, age is a string because it came from input(). The expression age + 1 therefore raises a TypeError because Python cannot add a string and an integer.
+
+One fix is to convert the input to an integer immediately:
+
+~~~python
+age = int(input("Enter your age: "))
+~~~
+
+For teaching beginners, it can also be useful to show the conversion as two separate steps first:
+
+~~~python
+age = input("Enter your age: ")
+print(type(age))
+
+age = int(age)
+next_age = age + 1
+~~~
+
+This makes the change in type visible and reinforces the pattern: input, string, conversion, calculation.
+
 ## Quick check
 
 Find and fix the problems in this program:
