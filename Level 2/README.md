@@ -2,7 +2,7 @@
 
 This directory tracks the CodeYoung Python Level 2 curriculum from Epicenter.
 
-The course resource listing contains 48 lesson plans. This index preserves the lesson order and identifies the GUI lessons that need special preparation. Detailed lesson notes, runnable examples, exercises, and instructor explanations will be added after each Canva presentation has been inspected and verified.
+The course resource listing contains 48 lesson plans. This index preserves the original lesson order and identifies GUI lessons that need special preparation. Extracted notes are kept in separate files.
 
 ## Source
 
@@ -15,30 +15,30 @@ The course resource listing contains 48 lesson plans. This index preserves the l
 
 | Session | Lesson title | Area | Extraction status |
 |---:|---|---|---|
-| 01 | Revision of Functions | Python revision | Title captured |
-| 02 | Revision of Tkinter | GUI | Partial Canva inspection |
-| 03 | Build GUI Application | GUI | Partial Canva inspection; source link needs verification |
-| 04 | Recursion | Algorithms | Title captured |
-| 05 | Searching Algorithms | Algorithms | Title captured |
-| 06 | Sorting Algorithms | Algorithms | Title captured |
-| 07 | More on Sorting Algorithms | Algorithms | Title captured |
-| 08 | Problem solving session-1 | Problem solving | Title captured |
-| 09 | Mini project-1 | Project | Title captured |
-| 10 | Assessment-1 | Assessment | Title captured |
-| 11 | Data structure-Stacks | Data structures | Title captured |
-| 12 | Data structure-Queues | Data structures | Title captured |
-| 13 | Data structure-Linked List | Data structures | Title captured |
-| 14 | Data structure- More on Linked List | Data structures | Title captured |
-| 15 | Problem solving session-2 | Problem solving | Title captured |
-| 16 | Mini project-2 | Project | Title captured |
-| 17 | Divide and Conqure | Algorithms | Title captured |
-| 18 | More on Divide and Conqure | Algorithms | Title captured |
-| 19 | Binary Trees | Data structures | Title captured |
-| 20 | More on Binary Trees | Data structures | Title captured |
-| 21 | Problem solving session-3 | Problem solving | Title captured |
-| 22 | Mini Project-3 | Project | Title captured |
-| 23 | Assessment-2 | Assessment | Title captured |
-| 24 | Major Project | Project | Title captured |
+| 01 | Revision of Functions and OOPs | Python revision | Notes extracted |
+| 02 | Revision of Tkinter | GUI | Partial inspection |
+| 03 | Build GUI Application | GUI | Partial inspection; source link needs verification |
+| 04 | Recursion | Algorithms | Notes extracted |
+| 05 | Searching Algorithms | Algorithms | Notes extracted |
+| 06 | Sorting Algorithms | Algorithms | Notes extracted |
+| 07 | More on Sorting Algorithms | Algorithms | Notes extracted |
+| 08 | Problem solving session-1 | Problem solving | Notes extracted |
+| 09 | Mini project-1 | GUI and project | Notes extracted |
+| 10 | Assessment-1 | Assessment | Notes extracted |
+| 11 | Data structure-Stacks | Data structures | Notes extracted |
+| 12 | Data structure-Queues | Data structures | Notes extracted |
+| 13 | Data structure-Linked List | Data structures | Notes extracted |
+| 14 | Data structure- More on Linked List | Data structures | Notes extracted |
+| 15 | Problem solving session-2 | Problem solving | Notes extracted |
+| 16 | Mini project-2 | Project | Notes extracted |
+| 17 | Divide and Conqure | Algorithms | Notes extracted |
+| 18 | More on Divide and Conqure | Algorithms | Notes extracted |
+| 19 | Binary Trees | Data structures | Notes extracted |
+| 20 | More on Binary Trees | Data structures | Notes extracted |
+| 21 | Problem solving session-3 | GUI and problem solving | Notes extracted |
+| 22 | Mini Project-3 | GUI and project | Notes extracted |
+| 23 | Assessment-2 | GUI and assessment | Notes extracted |
+| 24 | Major Project | GUI and project | Notes extracted |
 | 25 | Basics of Statistics | Statistics | Title captured |
 | 26 | Probability and Dealing with Data | Statistics | Title captured |
 | 27 | Accessing and Modifying Data in series | Data analysis | Title captured |
@@ -64,12 +64,29 @@ The course resource listing contains 48 lesson plans. This index preserves the l
 | 47 | Final Project | Project | Title captured |
 | 48 | Enhancing Final Project | Project | Title captured |
 
+## Extracted lesson notes
+
+- [Sessions 01-12](01-12_lesson_notes.md)
+- [Sessions 13-24](13-24_lesson_notes.md)
+
+The notes summarize the lesson plans in original wording. They are not verbatim reproductions of Canva slides.
+
 ## GUI preparation priority
 
-The two GUI lesson titles in the Python Level 2 resource list are:
+The two lesson titles explicitly focused on GUI in the Python Level 2 resource list are:
 
 1. Session 02: Revision of Tkinter
 2. Session 03: Build GUI Application
+
+Additional sessions that include GUI development:
+
+| Session | GUI content |
+|---:|---|
+| 09 | Tkinter sorting game using labels, entries, buttons, Canvas, and messagebox |
+| 21 | Toy factory GUI with Listbox and a browser GUI with back/forward navigation |
+| 22 | Messaging app using labels, entries, buttons, text, and grid |
+| 23 | Ticket booking GUI and a family tree drawn on Canvas |
+| 24 | Meal Planner GUI using Label, Entry, Button, Text, messagebox, and a binary tree |
 
 ### Session 02: Revision of Tkinter
 
@@ -102,8 +119,8 @@ The viewer returned the same Canva URL as Session 02. This may be a combined dec
 ## Current status
 
 - [x] Capture the complete Python Level 2 lesson title list.
-- [x] Identify the two Tkinter/GUI lesson titles.
-- [ ] Verify the individual Canva source links for Sessions 02 and 03.
-- [ ] Inspect all slides in the Tkinter/GUI presentations.
-- [ ] Extract and organize the remaining Python Level 2 lesson documents.
-- [ ] Prepare teaching notes, examples, and exercises for each lesson.
+- [x] Identify the GUI lessons in sessions 02, 03, 09, 21, 22, 23, and 24.
+- [x] Extract lesson-plan notes for sessions 01 and 04-24.
+- [ ] Verify the individual Canva source links and slide boundaries for sessions 02 and 03.
+- [ ] Extract lesson-plan notes for sessions 25-48.
+- [ ] Prepare runnable examples, student exercises, and instructor explanations for the extracted topics.
