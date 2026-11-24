@@ -1,126 +1,96 @@
 # Python Level 2
 
-This directory tracks the CodeYoung Python Level 2 curriculum from Epicenter.
-
-The course resource listing contains 48 lesson plans. This index preserves the original lesson order and identifies GUI lessons that need special preparation. Extracted notes are kept in separate files.
-
-## Source
-
-- Platform: CodeYoung Epicenter
-- Course: Python Level 2
-- Category: Lesson Plans
-- Total lesson plans listed: 48
+This directory organizes the 48-lesson Level 2 curriculum and the teaching notes prepared for it. The lesson order is preserved.
 
 ## Lesson index
 
-| Session | Lesson title | Area | Extraction status |
+| Session | Lesson title | Area | Notes status |
 |---:|---|---|---|
-| 01 | Revision of Functions and OOPs | Python revision | Notes extracted |
+| 01 | Revision of Functions and OOPs | Python revision | Lesson-plan notes available |
 | 02 | Revision of Tkinter | GUI | Partial inspection |
-| 03 | Build GUI Application | GUI | Partial inspection; source link needs verification |
-| 04 | Recursion | Algorithms | Notes extracted |
-| 05 | Searching Algorithms | Algorithms | Notes extracted |
-| 06 | Sorting Algorithms | Algorithms | Notes extracted |
-| 07 | More on Sorting Algorithms | Algorithms | Notes extracted |
-| 08 | Problem solving session-1 | Problem solving | Notes extracted |
-| 09 | Mini project-1 | GUI and project | Notes extracted |
-| 10 | Assessment-1 | Assessment | Notes extracted |
-| 11 | Data structure-Stacks | Data structures | Notes extracted |
-| 12 | Data structure-Queues | Data structures | Notes extracted |
-| 13 | Data structure-Linked List | Data structures | Notes extracted |
-| 14 | Data structure- More on Linked List | Data structures | Notes extracted |
-| 15 | Problem solving session-2 | Problem solving | Notes extracted |
-| 16 | Mini project-2 | Project | Notes extracted |
-| 17 | Divide and Conqure | Algorithms | Notes extracted |
-| 18 | More on Divide and Conqure | Algorithms | Notes extracted |
-| 19 | Binary Trees | Data structures | Notes extracted |
-| 20 | More on Binary Trees | Data structures | Notes extracted |
-| 21 | Problem solving session-3 | GUI and problem solving | Notes extracted |
-| 22 | Mini Project-3 | GUI and project | Notes extracted |
-| 23 | Assessment-2 | GUI and assessment | Notes extracted |
-| 24 | Major Project | GUI and project | Notes extracted |
-| 25 | Basics of Statistics | Statistics | Title captured |
-| 26 | Probability and Dealing with Data | Statistics | Title captured |
-| 27 | Accessing and Modifying Data in series | Data analysis | Title captured |
-| 28 | Accessing and Modifying Data in Dataframe | Data analysis | Title captured |
-| 29 | Adding and removing rows and columns | Data analysis | Title captured |
-| 30 | Dealing with Missing Data | Data analysis | Title captured |
-| 31 | Combining Data frames | Data analysis | Title captured |
-| 32 | Special In -built Functions | Data analysis | Title captured |
-| 33 | Custom Functions | Data analysis | Title captured |
-| 34 | Grouping Data | Data analysis | Title captured |
-| 35 | Mini- Project-4 | Project | Title captured |
-| 36 | Assessment-3 | Assessment | Title captured |
-| 37 | Introduction to Seaborn and Univariate plots | Data visualization | Title captured |
-| 38 | More on Univariate plots of Numerical Data | Data visualization | Title captured |
-| 39 | Bivariate plots of Numerical Data | Data visualization | Title captured |
-| 40 | More on Bivariate plots of Numerical Data | Data visualization | Title captured |
-| 41 | Plots for Categorical Data | Data visualization | Title captured |
-| 42 | More on Plots for Categorical Data | Data visualization | Title captured |
-| 43 | Exploring more on Plots for Categorical Data | Data visualization | Title captured |
-| 44 | Problem solving session-4 | Problem solving | Title captured |
-| 45 | Mini Project-5 | Project | Title captured |
-| 46 | Assessment-4 | Assessment | Title captured |
-| 47 | Final Project | Project | Title captured |
-| 48 | Enhancing Final Project | Project | Title captured |
+| 03 | Build GUI Application | GUI | Partial inspection; source boundary uncertain |
+| 04 | Recursion | Algorithms | Lesson-plan notes available |
+| 05 | Searching Algorithms | Algorithms | Lesson-plan notes available |
+| 06 | Sorting Algorithms | Algorithms | Lesson-plan notes available |
+| 07 | More on Sorting Algorithms | Algorithms | Lesson-plan notes available |
+| 08 | Problem solving session-1 | Problem solving | Lesson-plan notes available |
+| 09 | Mini project-1 | GUI and project | Lesson-plan notes available |
+| 10 | Assessment-1 | Assessment | Lesson-plan notes available |
+| 11 | Data structure-Stacks | Data structures | Lesson-plan notes available |
+| 12 | Data structure-Queues | Data structures | Lesson-plan notes available |
+| 13 | Data structure-Linked List | Data structures | Lesson-plan notes available |
+| 14 | Data structure- More on Linked List | Data structures | Lesson-plan notes available |
+| 15 | Problem solving session-2 | Problem solving | Lesson-plan notes available |
+| 16 | Mini project-2 | Project | Lesson-plan notes available |
+| 17 | Divide and Conqure | Algorithms | Lesson-plan notes available |
+| 18 | More on Divide and Conqure | Algorithms | Lesson-plan notes available |
+| 19 | Binary Trees | Data structures | Lesson-plan notes available |
+| 20 | More on Binary Trees | Data structures | Lesson-plan notes available |
+| 21 | Problem solving session-3 | GUI and problem solving | Lesson-plan notes available |
+| 22 | Mini Project-3 | GUI and project | Lesson-plan notes available |
+| 23 | Assessment-2 | GUI and assessment | Lesson-plan notes available |
+| 24 | Major Project | GUI and project | Lesson-plan notes available |
+| 25 | Basics of Statistics | Statistics | Partial slide inspection |
+| 26 | Probability and Dealing with Data | Statistics | Teaching outline draft |
+| 27 | Accessing and Modifying Data in series | Data analysis | Teaching outline draft |
+| 28 | Accessing and Modifying Data in Dataframe | Data analysis | Teaching outline draft |
+| 29 | Adding and removing rows and columns | Data analysis | Teaching outline draft |
+| 30 | Dealing with Missing Data | Data analysis | Teaching outline draft |
+| 31 | Combining Data frames | Data analysis | Teaching outline draft |
+| 32 | Special In -built Functions | Data analysis | Teaching outline draft |
+| 33 | Custom Functions | Data analysis | Teaching outline draft |
+| 34 | Grouping Data | Data analysis | Teaching outline draft |
+| 35 | Mini- Project-4 | Project | Project outline draft |
+| 36 | Assessment-3 | Assessment | Assessment outline draft |
+| 37 | Introduction to Seaborn and Univariate plots | Data visualization | Teaching outline draft |
+| 38 | More on Univariate plots of Numerical Data | Data visualization | Teaching outline draft |
+| 39 | Bivariate plots of Numerical Data | Data visualization | Teaching outline draft |
+| 40 | More on Bivariate plots of Numerical Data | Data visualization | Teaching outline draft |
+| 41 | Plots for Categorical Data | Data visualization | Teaching outline draft |
+| 42 | More on Plots for Categorical Data | Data visualization | Teaching outline draft |
+| 43 | Exploring more on Plots for Categorical Data | Data visualization | Teaching outline draft |
+| 44 | Problem solving session-4 | Problem solving | Practice outline draft |
+| 45 | Mini Project-5 | Project | Project outline draft |
+| 46 | Assessment-4 | Assessment | Assessment outline draft |
+| 47 | Final Project | Project | Project outline draft |
+| 48 | Enhancing Final Project | Project | Enhancement outline draft |
 
-## Extracted lesson notes
+## Lesson notes
 
 - [Sessions 01-12](01-12_lesson_notes.md)
 - [Sessions 13-24](13-24_lesson_notes.md)
+- [Sessions 25-36](25-36_lesson_notes.md)
+- [Sessions 37-48](37-48_lesson_notes.md)
 
-The notes summarize the lesson plans in original wording. They are not verbatim reproductions of Canva slides.
+## Reading the notes correctly
 
-## GUI preparation priority
+- Sessions 01-24 have lesson-plan summaries, with partial inspection and source-boundary limitations noted for Sessions 02 and 03.
+- Session 25 is based on inspection of slides 2-10 only. The remaining slides have not been inspected.
+- Sessions 26-48 have teaching outlines based on their lesson titles. They are not summaries of inspected original slides.
+- Suggested examples and projects are new teaching ideas. They must not be mistaken for original lesson requirements.
 
-The two lesson titles explicitly focused on GUI in the Python Level 2 resource list are:
+## GUI cross-reference
 
-1. Session 02: Revision of Tkinter
-2. Session 03: Build GUI Application
-
-Additional sessions that include GUI development:
+The following Level 2 sessions include GUI work:
 
 | Session | GUI content |
 |---:|---|
-| 09 | Tkinter sorting game using labels, entries, buttons, Canvas, and messagebox |
-| 21 | Toy factory GUI with Listbox and a browser GUI with back/forward navigation |
-| 22 | Messaging app using labels, entries, buttons, text, and grid |
-| 23 | Ticket booking GUI and a family tree drawn on Canvas |
-| 24 | Meal Planner GUI using Label, Entry, Button, Text, messagebox, and a binary tree |
+| 02 | Tkinter revision |
+| 03 | Geometry managers: pack(), grid(), place() |
+| 09 | Sorting game with Tkinter widgets and Canvas |
+| 21 | Toy factory Listbox and browser GUI |
+| 22 | Messaging app using Label, Entry, Button, Text, and grid |
+| 23 | Ticket booking GUI and family tree Canvas |
+| 24 | Meal Planner GUI |
 
-### Session 02: Revision of Tkinter
+See [the Tkinter learning materials](../09_tkinter/README.md) for the small-step widget sequence.
 
-The Canva viewer opened a 39-slide presentation. The visible structure includes a warm-up activity, homework discussion, recall test, concept test, in-class challenge, home task, and an introduction to Graphical User Interface (GUI).
+## Preparation rules
 
-The extracted explanation describes Tkinter as Python's standard GUI package and as an object-oriented interface to the Tk GUI toolkit. The deck also references Tk as cross-platform.
-
-Most detailed slide content is rendered as images, so the code examples and full explanations have not yet been verified.
-
-### Session 03: Build GUI Application
-
-The available extraction identified a section covering Tkinter geometry managers:
-
-- `pack()`
-- `grid()`
-- `place()`
-
-A page about the `grid()` method links to a CodeYoung sandbox exercise.
-
-The viewer returned the same Canva URL as Session 02. This may be a combined deck or a navigation mismatch. The source link and session boundaries must be verified before treating the two sessions as separate presentations.
-
-## Extraction rules
-
-- A lesson title is not treated as proof that its full content has been extracted.
-- Canva slides that render as images must be inspected visually before their code or wording is documented.
-- Each lesson should eventually have a concise concept note, a small runnable Python example, a student exercise, expected behaviour, common mistakes, and instructor explanation.
-- Keep examples small and separate so each concept can be taught and tested independently.
-- Do not copy long Canva slide text verbatim. Convert the teaching points into original explanations and examples.
-
-## Current status
-
-- [x] Capture the complete Python Level 2 lesson title list.
-- [x] Identify the GUI lessons in sessions 02, 03, 09, 21, 22, 23, and 24.
-- [x] Extract lesson-plan notes for sessions 01 and 04-24.
-- [ ] Verify the individual Canva source links and slide boundaries for sessions 02 and 03.
-- [ ] Extract lesson-plan notes for sessions 25-48.
-- [ ] Prepare runnable examples, student exercises, and instructor explanations for the extracted topics.
+1. Preserve the original lesson order.
+2. Distinguish verified content from teaching outlines created from titles.
+3. Keep examples small, runnable, and independently testable.
+4. Explain why each example exists and state its expected result.
+5. Give exercises clear requirements and expected behaviour.
+6. Verify package versions and code before classroom use.
+7. Do not use em dashes in repository artifacts.
