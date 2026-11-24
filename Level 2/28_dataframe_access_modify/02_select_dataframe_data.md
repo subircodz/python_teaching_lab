@@ -29,8 +29,7 @@ Name: S02, dtype: object
 First row by position:
 name     Asha
 marks      78
-Name: S01
- dtype: object
+Name: S01, dtype: object
 ```
 
 ## Try a small change
