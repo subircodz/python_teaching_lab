@@ -17,8 +17,8 @@ python 02_experimental_probability.py
 ## Expected output
 
 ```text
-Heads: 49
-Experimental probability: 0.49
+Heads: 51
+Experimental probability: 0.51
 Theoretical probability: 0.5
 ```
 
