@@ -1,14 +1,6 @@
 # Learning Roadmap
 
-This roadmap is provisional until the assigned CodeYoung syllabus and student level are confirmed. The assigned curriculum takes priority.
-
-## Phase 00: Confirm teaching requirements
-
-- [ ] Obtain the assigned syllabus or course outline.
-- [ ] Confirm student age range and prior coding experience.
-- [ ] Confirm class length, lesson frequency, and teaching platform.
-- [ ] Confirm which Python version and coding environment students use.
-- [ ] Confirm whether Tkinter is part of the course or only interview preparation.
+This roadmap tracks the teaching preparation sequence. Tkinter is a required area of preparation.
 
 ## Phase 01: Python foundations
 
@@ -41,13 +33,15 @@ This roadmap is provisional until the assigned CodeYoung syllabus and student le
 
 ## Phase 04: Collections and strings
 
-- [ ] String operations and indexing
-- [ ] Lists and common list methods
-- [ ] Tuples
-- [ ] Dictionaries
-- [ ] Sets if included in the assigned curriculum
+- [x] String operations and indexing
+- [x] Lists and common list methods
+- [x] Tuples
+- [x] Dictionaries
+- [x] Sets
 - [ ] Choosing a suitable collection
 - [ ] Simple searching, counting, and data processing
+
+Learning materials: [04_collections_and_strings/README.md](04_collections_and_strings/README.md).
 
 ## Phase 05: Functions
 
@@ -67,7 +61,7 @@ This roadmap is provisional until the assigned CodeYoung syllabus and student le
 - [ ] Number guessing game
 - [ ] Quiz program
 - [ ] Calculator
-- [ ] Other projects that match the assigned curriculum
+- [ ] Other practical projects
 
 ## Phase 07: Object-oriented programming
 
@@ -85,11 +79,11 @@ This roadmap is provisional until the assigned CodeYoung syllabus and student le
 - [ ] Basic `try` and `except`
 - [ ] Importing modules
 - [ ] Reusing code across Python files
-- [ ] Basic file operations if required
+- [ ] Basic file operations
 
 ## Phase 09: Tkinter fundamentals and GUI programming
 
-Tkinter is mandatory for instructor preparation because it came up in the interview.
+Tkinter is mandatory for instructor preparation.
 
 - [ ] Explain what a GUI is and when it is useful
 - [ ] Explain what Tkinter is
@@ -128,6 +122,4 @@ Technical reference: https://docs.python.org/3/library/tkinter.html
 
 ## Completion standard
 
-For each essential topic, I should be able to explain it simply, demonstrate it, predict its behaviour, identify common mistakes, solve a basic exercise without copying a solution, and help a student understand it.
-
-Do not complete every phase just for the sake of completion. Reorder or remove topics after reviewing the actual assigned curriculum.
+For each essential topic, explain it simply, demonstrate it, predict its behaviour, identify common mistakes, solve a basic exercise without copying a solution, and help a student understand it.
