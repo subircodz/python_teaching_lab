@@ -39,6 +39,8 @@ python_teaching_lab/
 ├── 08_errors_modules_and_files/
 ├── 09_tkinter/
 ├── 10_teaching_practice/
+├── Level 2/
+│   └── README.md
 ├── lesson_plans/
 ├── exercises/
 │   ├── student/
