@@ -40,17 +40,24 @@ This roadmap tracks the teaching preparation sequence. Tkinter is a required are
 - [x] Sets
 - [ ] Choosing a suitable collection
 - [ ] Simple searching, counting, and data processing
+- [ ] Run and review all examples and instructor solutions
+- [ ] Practise teaching this phase without reading from the notes
 
 Learning materials: [04_collections_and_strings/README.md](04_collections_and_strings/README.md).
 
 ## Phase 05: Functions
 
-- [ ] Defining and calling functions
-- [ ] Parameters and arguments
-- [ ] Return values
-- [ ] Local variables and scope
-- [ ] Reusing logic
-- [ ] Common function mistakes
+- [x] Function definitions and calls
+- [x] Parameters and arguments
+- [x] Positional, keyword, and default arguments
+- [x] Return values
+- [x] Local variables and basic scope
+- [x] Breaking tasks into reusable functions
+- [x] Practice exercises and instructor solutions
+- [ ] Run and review all examples and instructor solutions
+- [ ] Practise explaining functions and tracing function calls
+
+Learning materials: [05_functions/README.md](05_functions/README.md).
 
 ## Phase 06: Problem solving and mini projects
 
