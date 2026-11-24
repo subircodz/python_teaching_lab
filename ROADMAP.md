@@ -81,6 +81,7 @@ Learning materials: [06_problem_solving_and_projects/README.md](06_problem_solvi
 - [x] Instance attributes and class attributes at the right level
 - [x] Basic inheritance, method overriding, and polymorphism
 - [x] Simple examples that students can relate to
+- [x] Lesson materials, exercises, project, and instructor solutions created
 - [ ] Run and review all examples and instructor solutions
 - [ ] Test the student records project against its checklist
 
@@ -88,12 +89,19 @@ Learning materials: [07_object_oriented_programming/README.md](07_object_oriente
 
 ## Phase 08: Errors, exceptions, modules, and files
 
-- [ ] Syntax errors versus runtime errors
-- [ ] Reading a traceback at a beginner level
-- [ ] Basic `try` and `except`
-- [ ] Importing modules
-- [ ] Reusing code across Python files
-- [ ] Basic file operations
+- [x] Explain syntax errors and exceptions during execution
+- [x] Read a beginner-level traceback
+- [x] Handle expected problems with `try` and `except`
+- [x] Understand `else` and `finally` at a basic level
+- [x] Import built-in modules
+- [x] Create and import a simple user-defined module
+- [x] Read, write, and append text files
+- [x] Use `with open(...)` to manage files
+- [x] Notes Manager mini project, exercises, and instructor solutions created
+- [ ] Run and review all examples and instructor solutions
+- [ ] Test the Notes Manager project against its checklist
+
+Learning materials: [08_errors_modules_and_files/README.md](08_errors_modules_and_files/README.md).
 
 ## Phase 09: Tkinter fundamentals and GUI programming
 
