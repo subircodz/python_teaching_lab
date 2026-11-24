@@ -15,6 +15,10 @@ This is the working preparation backlog. Tkinter is required preparation and is 
 - [x] Create the functions lesson sequence, exercises, and instructor solutions.
 - [ ] Run and review all functions examples and instructor solutions.
 - [ ] Practise explaining function calls, parameters, return values, and scope.
+- [x] Create the problem-solving and mini-project lesson sequence, exercises, and instructor solutions.
+- [ ] Run and review all examples and instructor solutions in Topic 06.
+- [ ] Test each mini project against its test checklist.
+- [ ] Practise guiding a learner through planning, coding, testing, and debugging a project.
 
 ## Priority 1: Current topic verification
 
@@ -50,6 +54,7 @@ This is the working preparation backlog. Tkinter is required preparation and is 
 - [x] Add provisional Python foundations notes, practice exercises, and instructor solutions.
 - [x] Add dictionary and set lessons, exercises, and instructor solutions.
 - [x] Add functions lessons, exercises, and instructor solutions.
+- [x] Add problem-solving lessons, mini projects, exercises, and instructor solutions.
 - [ ] Add lesson plans for teaching topics.
 - [ ] Add tested demonstrations where a separate demo is useful.
 - [ ] Update this list and `ROADMAP.md` after each meaningful unit.
