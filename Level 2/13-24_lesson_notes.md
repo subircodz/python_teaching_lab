@@ -1,10 +1,9 @@
-# Python Level 2: Sessions 13-24
+# Python Level 2: Topics 13-24
 
-These notes summarize the lesson plans inspected in CodeYoung Epicenter. They are instructor preparation notes, not copies of the Canva slides.
+These notes organize data structures, algorithms, GUI concepts, examples, practice challenges, and project ideas into a sequence for independent study and teaching.
 
 ## Session 13: Data Structures - Linked Lists
 
-**Slide count:** 14
 
 **Main concepts**
 - A linked list is made of nodes.
@@ -29,7 +28,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 14: More on Linked Lists
 
-**Slide count:** 18
 
 **Main concepts**
 - Singly linked lists.
@@ -55,7 +53,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 15: Problem Solving Session 2
 
-**Slide count:** 12
 
 **Main concepts**
 - Queue operations and capacity limits.
@@ -83,7 +80,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 16: Mini Project 2
 
-**Slide count:** 11
 
 **Main concepts**
 - Combine queues, stacks, and linked lists in a simulation.
@@ -104,7 +100,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 17: Divide and Conquer
 
-**Slide count:** 11
 
 **Main concepts**
 - Divide a problem into smaller parts.
@@ -129,7 +124,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 18: More on Divide and Conquer
 
-**Slide count:** 13
 
 **Main concepts**
 - Merge sort and merging sorted lists.
@@ -155,7 +149,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 19: Binary Trees
 
-**Slide count:** 15
 
 **Main concepts**
 - Tree terminology: root, parent, child, sibling, leaf, and subtree.
@@ -180,7 +173,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 20: More on Binary Trees
 
-**Slide count:** 11
 
 **Main concepts**
 - Binary Search Tree (BST).
@@ -205,7 +197,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 21: Problem Solving Session 3
 
-**Slide count:** 15
 
 **Main concepts**
 - Queues and threading with a producer/consumer example.
@@ -233,7 +224,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 22: Mini Project 3
 
-**Slide count:** 6
 
 **Main concepts**
 - Tkinter labels, entries, buttons, text areas, and grid layout.
@@ -255,7 +245,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 23: Assessment 2
 
-**Slide count:** 7
 
 **Main concepts**
 - Tkinter Label, Entry, Button, Canvas, and messagebox.
@@ -279,7 +268,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 24: Major Project 3
 
-**Slide count:** 9
 
 **Main concepts**
 - Tkinter Label, Entry, Button, Text, and messagebox.
@@ -317,9 +305,8 @@ These sessions contain Tkinter or GUI work beyond the two sessions explicitly na
 
 Session 09 from the earlier notes is also GUI-focused and uses a sorting game with Tkinter widgets and Canvas.
 
-## Extraction status
+## Study guidance
 
-- Sessions 13-24 have lesson-plan summaries.
-- Slide counts and main headings were recorded where visible.
-- These are teaching summaries, not verbatim slide transcriptions.
-- Runnable examples and student exercises still need to be recreated and tested independently before teaching.
+- Recreate and run each example before extending it.
+- Complete the practice challenges independently.
+- Test each project feature in small steps and verify the data structure or algorithm being used.

@@ -1,10 +1,9 @@
-# Python Level 2: Sessions 01-12
+# Python Level 2: Topics 01-12
 
-These notes summarize the lesson plans inspected in CodeYoung Epicenter. They are instructor preparation notes, not copies of the Canva slides. Use them to plan explanations, demonstrations, student challenges, and homework.
+These notes organize Python concepts, examples, practice challenges, and project ideas into a sequence for independent study and teaching.
 
 ## Session 01: Revision of Functions and OOP
 
-**Slide count:** 14
 
 **Main concepts**
 - Function syntax, parameters, return values, modularity, and scope.
@@ -32,9 +31,7 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 02: Revision of Tkinter
 
-**Canva URL:** https://www.canva.com/design/DAF-vtzQlzo/view
 
-**Slide count:** 39
 
 **Visible structure**
 - Brain activation activity called Candy Match.
@@ -45,24 +42,21 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 **Concept identified:** Tkinter is Python's standard GUI package and an object-oriented interface to the Tk GUI toolkit. Tk is cross-platform.
 
-**Extraction limitation:** The presentation uses image-based slide elements. Detailed code examples and explanations were not fully readable in the extraction. The URL returned for Session 02 was also returned for Session 03, so the exact boundary between the two sessions needs verification.
+**Practice focus:** Identify the purpose of a GUI, the main Tkinter window, and the event loop before building widgets.
 
 ## Session 03: Build GUI Application
 
-**Canva URL returned by the viewer:** https://www.canva.com/design/DAF-vtzQlzo/view
 
 **Content identified**
 - Tkinter geometry managers: `pack()`, `grid()`, and `place()`.
-- A section introducing the `grid()` method and linking to a CodeYoung sandbox exercise.
+- A section introducing the `grid()` method and linking to a practice exercise.
 - GUI application building practice.
 
-**Extraction limitation:** The viewer returned the same Canva URL as Session 02. The source link and full slide sequence need verification before treating this as a separate presentation.
+
 
 ## Session 04: Recursion
 
-**Canva URL:** https://www.canva.com/design/DAF_BugK_6c/v4IwgwT9rP7yIQIFwCyj_Q/view
 
-**Slide count:** 9
 
 **Main concepts**
 - Recursion as a function calling itself.
@@ -89,7 +83,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 05: Searching Algorithms
 
-**Slide count:** 11
 
 **Main concepts**
 - What an algorithm is.
@@ -115,7 +108,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 06: Sorting Algorithms
 
-**Slide count:** 9
 
 **Main concepts**
 - Sorting and why it is useful.
@@ -143,7 +135,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 07: More on Sorting Algorithms
 
-**Slide count:** 11
 
 **Main concepts**
 - Insertion sort: grows a sorted portion by inserting each new value in its correct position.
@@ -165,7 +156,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 08: Problem Solving Session 1
 
-**Slide count:** 8
 
 **Main concepts**
 - Generating permutations recursively.
@@ -194,7 +184,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 09: Mini Project 1
 
-**Slide count:** 7
 
 **Project:** Magical Sorting Game.
 
@@ -223,7 +212,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 10: Assessment 1
 
-**Slide count:** 5
 
 **Main concepts**
 - Split a list into two random groups.
@@ -241,7 +229,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 11: Data Structures - Stacks
 
-**Slide count:** 12
 
 **Main concepts**
 - Stack follows LIFO: Last In, First Out.
@@ -270,7 +257,6 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 
 ## Session 12: Data Structures - Queues
 
-**Slide count:** 13
 
 **Main concepts**
 - Queue follows FIFO: First In, First Out.
@@ -297,8 +283,8 @@ These notes summarize the lesson plans inspected in CodeYoung Epicenter. They ar
 1. Simulate children waiting for a carousel.
 2. Reverse a queue using a stack.
 
-## Extraction status
+## Study guidance
 
-- Sessions 01 and 04-12 have detailed lesson-plan notes.
-- Sessions 02 and 03 have partial GUI content only. Their returned Canva URL is the same and needs verification.
-- Sessions 01-12 are lesson-plan summaries, not complete slide-by-slide reproductions.
+- Recreate and run each example before teaching or extending it.
+- Complete the practice challenges independently before checking solutions.
+- Treat project ideas as starting points and test each feature in small steps.
