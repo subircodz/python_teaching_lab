@@ -30,7 +30,7 @@ This directory organizes the 48-lesson Level 2 curriculum and the teaching notes
 | 22 | Mini Project-3 | GUI and project | Lesson-plan notes available |
 | 23 | Assessment-2 | GUI and assessment | Lesson-plan notes available |
 | 24 | Major Project | GUI and project | Lesson-plan notes available |
-| 25 | Basics of Statistics | Statistics | Partial slide inspection |
+| 25 | Basics of Statistics | Statistics | Partial source inspection; teaching examples added |
 | 26 | Probability and Dealing with Data | Statistics | Teaching outline draft |
 | 27 | Accessing and Modifying Data in series | Data analysis | Teaching outline draft |
 | 28 | Accessing and Modifying Data in Dataframe | Data analysis | Teaching outline draft |
@@ -68,6 +68,12 @@ This directory organizes the 48-lesson Level 2 curriculum and the teaching notes
 - Session 25 is based on inspection of slides 2-10 only. The remaining slides have not been inspected.
 - Sessions 26-48 have teaching outlines based on their lesson titles. They are not summaries of inspected original slides.
 - Suggested examples and projects are new teaching ideas. They must not be mistaken for original lesson requirements.
+
+## Session 25 teaching materials
+
+- [Session 25: Basics of Statistics](25_basics_of_statistics/README.md)
+
+The folder contains separate Python demonstrations and matching explanations for mean, median, mode, probability, variance, and standard deviation. The source presentation was only partially inspected, so these are original teaching examples rather than a complete reproduction of the slides.
 
 ## GUI cross-reference
 
