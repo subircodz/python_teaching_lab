@@ -75,12 +75,16 @@ Learning materials: [06_problem_solving_and_projects/README.md](06_problem_solvi
 
 ## Phase 07: Object-oriented programming
 
-- [ ] Classes and objects
-- [ ] Attributes and methods
-- [ ] `__init__`
-- [ ] Instance attributes and class attributes at the right level
-- [ ] Inheritance and polymorphism if required
-- [ ] Simple examples that students can relate to
+- [x] Classes and objects
+- [x] Attributes and methods
+- [x] `__init__`
+- [x] Instance attributes and class attributes at the right level
+- [x] Basic inheritance, method overriding, and polymorphism
+- [x] Simple examples that students can relate to
+- [ ] Run and review all examples and instructor solutions
+- [ ] Test the student records project against its checklist
+
+Learning materials: [07_object_oriented_programming/README.md](07_object_oriented_programming/README.md).
 
 ## Phase 08: Errors, exceptions, modules, and files
 
