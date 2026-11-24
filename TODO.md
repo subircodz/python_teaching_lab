@@ -20,6 +20,10 @@ This is the working preparation backlog. Tkinter is required preparation and is 
 - [ ] Run and review all examples and instructor solutions in Topic 07.
 - [ ] Test the student records project against its test checklist.
 - [ ] Practise explaining classes, objects, attributes, methods, and `self` without reading from the notes.
+- [x] Create the errors, exceptions, modules, and files lesson sequence, exercises, mini project, and instructor solutions.
+- [ ] Run and review all examples and instructor solutions in Topic 08.
+- [ ] Test the Notes Manager project against its test checklist.
+- [ ] Practise explaining tracebacks, exception handling, imports, and file modes without reading from the notes.
 - [ ] Run and review all examples and instructor solutions in Topic 06.
 - [ ] Test each mini project against its test checklist.
 - [ ] Practise guiding a learner through planning, coding, testing, and debugging a project.
@@ -32,6 +36,10 @@ This is the working preparation backlog. Tkinter is required preparation and is 
 - [ ] Run every example in `05_functions/04_scope_and_reusable_logic.md`.
 - [ ] Check instructor solutions against each exercise contract.
 - [ ] Correct any code or explanation issues found during execution.
+- [ ] Run the examples in `08_errors_modules_and_files/`.
+- [ ] Test module imports using two separate Python files.
+- [ ] Test file reading, writing, appending, and missing-file handling.
+- [ ] Run the Notes Manager project against every test case.
 
 ## Priority 2: Python teaching preparation
 
@@ -60,6 +68,7 @@ This is the working preparation backlog. Tkinter is required preparation and is 
 - [x] Add functions lessons, exercises, and instructor solutions.
 - [x] Add problem-solving lessons, mini projects, exercises, and instructor solutions.
 - [x] Add OOP lessons, exercises, a mini project, and instructor solutions.
+- [x] Add errors, exceptions, modules, and files lessons, exercises, a mini project, and instructor solutions.
 - [ ] Add lesson plans for teaching topics.
 - [ ] Add tested demonstrations where a separate demo is useful.
 - [ ] Update this list and `ROADMAP.md` after each meaningful unit.
