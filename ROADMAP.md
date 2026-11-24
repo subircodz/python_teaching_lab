@@ -61,14 +61,17 @@ Learning materials: [05_functions/README.md](05_functions/README.md).
 
 ## Phase 06: Problem solving and mini projects
 
-- [ ] Breaking a task into smaller steps
-- [ ] Writing pseudocode when useful
-- [ ] Predicting program output
-- [ ] Debugging and testing
-- [ ] Number guessing game
-- [ ] Quiz program
-- [ ] Calculator
-- [ ] Other practical projects
+- [x] Breaking a task into smaller steps
+- [x] Writing pseudocode when useful
+- [x] Predicting program output
+- [x] Debugging and testing
+- [x] Number guessing game
+- [x] Quiz program
+- [x] Calculator
+- [ ] Run and review all examples and instructor solutions
+- [ ] Practise guiding a learner through a project without giving the solution
+
+Learning materials: [06_problem_solving_and_projects/README.md](06_problem_solving_and_projects/README.md).
 
 ## Phase 07: Object-oriented programming
 
