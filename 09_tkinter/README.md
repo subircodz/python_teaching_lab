@@ -1,21 +1,18 @@
 # Tkinter Fundamentals
 
-This directory contains small, separate lessons for learning Tkinter from the beginning. Each Python example demonstrates one main idea. The matching Markdown lesson explains why the code exists, what each important line does, how to run it, and what result to expect.
+This directory contains small, separate lessons. Each Python file demonstrates one main idea. Its matching Markdown file explains why the code exists, how it works, how to run it, and what result to expect.
 
 ## Learning sequence
 
 1. [Your first Tkinter window](01_first_window.md)
 2. [Displaying text with a Label](02_label.md)
 3. [Changing a Label's text colour](03_label_text_color.md)
-4. Button widget
-5. Entry widget and user input
-6. Reading input and displaying output
-7. Callback functions and event-driven programming
-8. Layout managers: `pack()`, `grid()`, and `place()`
-9. Widget configuration and basic validation
-10. Small GUI applications
+4. [Creating a Button](04_button.md)
+5. [Making a Button perform an action](05_button_command.md)
+6. [Creating an Entry widget](06_entry.md)
+7. [Reading input and displaying output](07_read_entry.md)
 
-The sequence will grow as each concept is taught and tested.
+Next: Text widgets, keyboard events, layout managers, Frames, selection widgets, dialogs, Canvas, menus, themed widgets, and small applications.
 
 ## How to study
 
@@ -23,34 +20,25 @@ The sequence will grow as each concept is taught and tested.
 - Run its matching Python file.
 - Change one small thing and run it again.
 - Answer the check questions without looking at the explanation.
-- Do not move to the next lesson until you can explain the current one in your own words.
+- Do not move on until you can explain the current concept in your own words.
 
 ## Run an example
-
-From the repository root, run:
 
 ~~~bash
 python3 09_tkinter/01_first_window.py
 ~~~
 
-Use the matching filename for the lesson you want to run.
-
 ## Environment
 
-Tkinter must be installed in the Python environment used to run the examples. On Debian-based Linux systems, if it is missing, install it with:
+On Debian-based Linux systems, install Tkinter if it is missing with `sudo apt install python3-tk`. Test it with `python3 -m tkinter`.
 
-~~~bash
-sudo apt install python3-tk
-~~~
+## Important concepts
 
-You can check the installation with:
+- **Widget:** A visual element such as a Label, Button, or Entry.
+- **Parent:** The window or Frame that contains a widget.
+- **Layout manager:** The system that places widgets inside their parent.
+- **Callback:** A function Tkinter runs in response to an action.
+- **Event:** Something that happens, such as a click or key press.
+- **Event loop:** The process that keeps the application active and processes events.
 
-~~~bash
-python3 -m tkinter
-~~~
-
-A small test window should appear.
-
-## Important learning rule
-
-A Python file is the runnable demonstration, not the complete lesson. Use the matching Markdown file to understand the purpose and behaviour of the code. Do not treat copying a working example as proof that the concept is understood.
+Use one geometry manager per parent container. Do not mix `pack()` and `grid()` for widgets that share the same parent. These examples are teaching demonstrations, not production-ready applications.
