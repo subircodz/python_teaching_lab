@@ -2,7 +2,7 @@
 
 This directory contains the core reference material for teaching the first steps of Python. Use it to refresh your own understanding, prepare live demonstrations, and explain concepts in beginner-friendly language.
 
-The assigned CodeYoung syllabus and student level will take priority once confirmed. Until then, these materials follow a practical beginner sequence.
+Use the sequence below as a practical beginner path. Adjust the pace based on the learner's current understanding.
 
 ## Lessons
 
