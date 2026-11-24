@@ -107,10 +107,10 @@ Learning materials: [08_errors_modules_and_files/README.md](08_errors_modules_an
 
 Tkinter is mandatory for instructor preparation.
 
-- [ ] Explain what a GUI is and when it is useful
-- [ ] Explain what Tkinter is
-- [ ] Create the main application window
-- [ ] Understand the event loop and `mainloop()`
+- [x] Explain what a GUI is and when it is useful
+- [x] Explain what Tkinter is
+- [x] Create the main application window
+- [x] Understand the event loop and `mainloop()`
 - [ ] Use labels, buttons, entry fields, and text widgets
 - [ ] Read input and display results
 - [ ] Explain event-driven programming
@@ -129,7 +129,7 @@ Tkinter is mandatory for instructor preparation.
 - [ ] Practise interview questions and student-friendly explanations
 - [ ] Check Python version and Tkinter availability in the teaching environment
 
-Technical reference: https://docs.python.org/3/library/tkinter.html
+Learning materials: [09_tkinter/README.md](09_tkinter/README.md).\n\nTechnical reference: https://docs.python.org/3/library/tkinter.html
 
 ## Phase 10: Teaching practice
 
