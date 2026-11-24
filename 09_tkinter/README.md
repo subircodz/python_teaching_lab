@@ -6,13 +6,14 @@ This directory contains small, separate lessons for learning Tkinter from the be
 
 1. [Your first Tkinter window](01_first_window.md)
 2. [Displaying text with a Label](02_label.md)
-3. Button widget
-4. Entry widget and user input
-5. Reading input and displaying output
-6. Callback functions and event-driven programming
-7. Layout managers: `pack()`, `grid()`, and `place()`
-8. Widget configuration and basic validation
-9. Small GUI applications
+3. [Changing a Label's text colour](03_label_text_color.md)
+4. Button widget
+5. Entry widget and user input
+6. Reading input and displaying output
+7. Callback functions and event-driven programming
+8. Layout managers: `pack()`, `grid()`, and `place()`
+9. Widget configuration and basic validation
+10. Small GUI applications
 
 The sequence will grow as each concept is taught and tested.
 
