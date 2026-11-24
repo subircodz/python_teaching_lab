@@ -1,0 +1,12 @@
+import tkinter
+window = tkinter.Tk()
+window.title("Frames")
+window.geometry("400x250")
+top_frame = tkinter.Frame(window, bg="lightblue", padx=10, pady=10)
+top_frame.pack(fill="x", padx=10, pady=10)
+tkinter.Label(top_frame, text="Name:").pack(side="left")
+tkinter.Entry(top_frame).pack(side="left", padx=10)
+bottom_frame = tkinter.Frame(window, bg="lightyellow", padx=10, pady=10)
+bottom_frame.pack(fill="x", padx=10, pady=10)
+tkinter.Button(bottom_frame, text="Save").pack()
+window.mainloop()

@@ -1,0 +1,11 @@
+import tkinter
+window = tkinter.Tk()
+window.title("Canvas Drawing")
+window.geometry("450x350")
+canvas = tkinter.Canvas(window, width=400, height=280, bg="white")
+canvas.pack(padx=10, pady=10)
+canvas.create_line(20, 20, 180, 20, fill="blue", width=3)
+canvas.create_rectangle(30, 50, 150, 130, fill="lightblue")
+canvas.create_oval(190, 50, 300, 130, fill="lightgreen")
+canvas.create_text(200, 200, text="My Canvas", font=("Arial", 16))
+window.mainloop()
